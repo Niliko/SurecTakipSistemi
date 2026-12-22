@@ -4,7 +4,7 @@
 
 > ℹ️ **Not:** Bu depo yalnızca projenin tanıtımı içindir. Kaynak kodlar gizlidir ve paylaşılmamaktadır.
 
-<!-- Demo videosu: GitHub'da README'yi düzenlerken .mp4 dosyasını bu satırın altına sürükleyip bırakın; GitHub videoyu otomatik olarak gömer. -->
+https://github.com/user-attachments/assets/2b6750e7-292e-4314-8bf6-7cf275435c02
 
 ---
 
